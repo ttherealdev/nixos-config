@@ -1,0 +1,46 @@
+{ pkgs, ... }:
+
+{
+  imports = [ ./obsidian.nix ];
+
+  home.username = "anas";
+  home.homeDirectory = "/home/anas";
+  home.stateVersion = "26.05";
+
+  programs.git.enable = true;
+  programs.git.settings.credential.helper = "!gh auth git-credential";
+  programs.git.settings.user.name = "anas";
+  programs.git.settings.user.email = "anasmo.dev@gmail.com";
+  programs.yazi = {
+    enable = true;
+    settings = {
+      mgr.show_hidden = true;
+    };
+  };
+
+  home.packages = with pkgs; [
+    fish
+    starship
+    fastfetch
+    eza
+    bat
+    zoxide
+    fzf
+    neovim
+    ripgrep
+    fd
+    gcc
+    gnumake
+    unzip
+    tree-sitter
+    nodejs
+    nil
+    lua-language-server
+    pyright
+    typescript-language-server
+    bash-language-server
+    bibata-cursors
+  ];
+
+  programs.home-manager.enable = true;
+}

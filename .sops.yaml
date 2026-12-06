@@ -1,0 +1,10 @@
+keys:
+  - &user_anas age1an3382cy5j0k8qt4h968298lvnw63qymf3hcqlhjpyc0ykmgp96q8vx4gj
+  - &host_nixos age1wvm4pceck3k9xfkqha9z6etl9szhjtlk5569tk74dzcg2haqu34qdau2x6
+
+creation_rules:
+  - path_regex: secrets/secrets\.yaml$
+    key_groups:
+      - age:
+          - *user_anas
+          - *host_nixos
