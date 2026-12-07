@@ -17,6 +17,7 @@
     discord
     zoom-us
     brave
+    telegram-desktop
     zed-editor
     bun
     rustup
