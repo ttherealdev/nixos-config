@@ -23,7 +23,6 @@
     rustup
     pnpm
     nodejs
-    npm
     openrgb
     quickshell
 
