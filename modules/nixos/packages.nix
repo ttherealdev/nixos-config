@@ -22,6 +22,7 @@
     bun
     rustup
     pnpm
+    nodejs
     openrgb
     quickshell
 
