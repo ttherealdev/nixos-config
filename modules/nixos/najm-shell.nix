@@ -13,6 +13,6 @@
 
   environment.variables.QML2_IMPORT_PATH = [
     "${pkgs.qt6.qtmultimedia}/lib/qt-6/qml"
-    "${inputs.m3shapes.packages.${pkgs.system}.default}/lib/qt-6/qml"
+    "${inputs.m3shapes.packages.${pkgs.stdenv.hostPlatform.system}.default}/lib/qt-6/qml"
   ];
 }

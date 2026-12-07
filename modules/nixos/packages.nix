@@ -46,7 +46,7 @@
     pwvucontrol
     cava
 
-    inputs.zen-browser.packages.${pkgs.system}.default
-    inputs.strata.packages.${pkgs.system}.default
+    inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.strata.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 }
