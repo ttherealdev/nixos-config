@@ -8,6 +8,17 @@ in
 
   programs.niri.enable = false;
   programs.niri.useNautilus = false;
+
+
+
+  xdg.mime.addedAssociations = {
+    "application/pdf" = [ "zen-beta.desktop" ];
+    "image/png"       = [ "zen-beta.desktop" ];
+    "image/jpeg"      = [ "zen-beta.desktop" ];
+    "image/webp"      = [ "zen-beta.desktop" ];
+    "image/gif"       = [ "zen-beta.desktop" ];
+    "image/svg+xml"   = [ "zen-beta.desktop" ];
+  };
   
   services.greetd = {
     enable = true;
