@@ -16,6 +16,7 @@
     vesktop
     discord
     zoom-us
+    brave
     zed-editor
     bun
     rustup
