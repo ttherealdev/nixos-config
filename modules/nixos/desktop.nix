@@ -1,9 +1,14 @@
-{ config, pkgs, ... }:
+{ config, pkgs, inputs, ... }:
 
+let
+  strata = inputs.strata.packages.${pkgs.stdenv.hostPlatform.system}.default;
+in
 {
   programs.hyprland.enable = true;
-  programs.niri.enable = false;
 
+  programs.niri.enable = false;
+  programs.niri.useNautilus = false;
+  
   services.greetd = {
     enable = true;
     useTextGreeter = true;
@@ -16,7 +21,7 @@
   };
 
   services.hardware.openrgb.enable = true;
-
+  services.dbus.packages = [ strata.fileManagerService ];
   services.gvfs.enable = true;
   services.udisks2.enable = true;
 }
