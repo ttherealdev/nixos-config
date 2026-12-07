@@ -4,18 +4,9 @@
   programs.obsidian = {
     enable = true;
 
-    package = pkgs.obsidian.overrideAttrs (old: {
-      nativeBuildInputs = (old.nativeBuildInputs or [ ]) ++ [ pkgs.asar ];
-      installPhase = old.installPhase + ''
-        a=$out/share/obsidian/obsidian.asar
-        asar extract $a obs-src
-        grep -q 'C=d.origin' obs-src/main.js
-        sed -i 's/C=d\.origin/C=d?.origin/' obs-src/main.js
-        chmod u+w $a
-        asar pack obs-src $a
-        chmod 444 $a
-      '';
-    });
+    # Obsidian 1.15.1 crashes on Electron 44/45; nixpkgs fixed it by pinning Electron 43
+    # (NixOS/nixpkgs#595024). Same pin here until the locked nixpkgs includes it, then remove.
+    package = pkgs.obsidian.override { electron = pkgs.electron_43; };
 
     vaults.brain.target = "Documents/Brain";
 
