@@ -23,7 +23,7 @@
     rustup
     pnpm
     nodejs
-    openrgb
+    openrgb-with-all-plugins
     quickshell
 
     (python3.withPackages (ps: [ ps.pillow ps.materialyoucolor ]))
