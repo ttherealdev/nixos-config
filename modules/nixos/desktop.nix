@@ -19,6 +19,14 @@ in
     "image/gif"       = [ "zen-beta.desktop" ];
     "image/svg+xml"   = [ "zen-beta.desktop" ];
   };
+  xdg.portal = {
+    enable = true;
+    extraPortals = [ strata.fileChooserPortal ];
+    config.hyprland = {
+      default = [ "hyprland" "gtk" ];
+      "org.freedesktop.impl.portal.FileChooser" = [ "strata" "gtk" ];
+    };
+  };
   
   services.greetd = {
     enable = true;
