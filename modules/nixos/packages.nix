@@ -36,6 +36,7 @@
     brightnessctl
     playerctl
     hyprsunset
+    hyprpicker
     gammastep
     pulseaudio
     hyprlock
