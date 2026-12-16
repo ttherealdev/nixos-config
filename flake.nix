@@ -30,9 +30,24 @@
       url = "github:soramanew/m3shapes";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    heronite = {
+      url = "github:RafaelGoulartB/Heronite";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, home-manager, sops-nix, zen-browser, strata, m3shapes, ... }@inputs:
+  outputs =
+    {
+      self,
+      nixpkgs,
+      home-manager,
+      sops-nix,
+      zen-browser,
+      strata,
+      m3shapes,
+      ...
+    }@inputs:
     let
       system = "x86_64-linux";
     in

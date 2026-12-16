@@ -1,6 +1,10 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
+  imports = [
+    inputs.heronite.nixosModules.default
+  ];
+
   hardware.graphics = {
     enable = true;
     enable32Bit = true;
@@ -12,6 +16,16 @@
     enable = true;
     remotePlay.openFirewall = true;
     localNetworkGameTransfers.openFirewall = true;
+  };
+
+  programs.heronite = {
+    enable = true;
+    enableNixLd = true;
+    extraPackages = with pkgs; [
+      gamescope
+      mangohud
+      gamemode
+    ];
   };
 
   environment.systemPackages = with pkgs; [

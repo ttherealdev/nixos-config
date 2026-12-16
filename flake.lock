@@ -1,5 +1,25 @@
 {
   "nodes": {
+    "heronite": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797438042,
+        "narHash": "sha256-++YozKdwzI3rnuiVisHrHh/w3tewQHtmF36YVj46Yvk=",
+        "owner": "RafaelGoulartB",
+        "repo": "Heronite",
+        "rev": "98d506f8144fcdc982da2c047ca6eb830d6abaa5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "RafaelGoulartB",
+        "repo": "Heronite",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -116,6 +136,7 @@
     },
     "root": {
       "inputs": {
+        "heronite": "heronite",
         "home-manager": "home-manager",
         "m3shapes": "m3shapes",
         "nixpkgs": "nixpkgs",
