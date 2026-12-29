@@ -3,7 +3,6 @@
 {
   imports = [ inputs.strata.nixosModules.default ];
 
-  # also turns on gvfs (network shares) and udisks2 (disks)
   programs.strata = {
     enable = true;
     fileChooserPortal.enable = true;

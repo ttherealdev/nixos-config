@@ -13,7 +13,6 @@
   programs.git.settings.user.email = "anasmo.dev@gmail.com";
   programs.yazi = {
     enable = true;
-    # colours and layout come from najm (najm setup yazi)
     settings = {
       mgr = {
         show_hidden = true;
@@ -29,12 +28,11 @@
       };
     };
   };
-  # settings and colours come from najm (najm setup mpv)
   programs.mpv = {
     enable = true;
     scripts = with pkgs.mpvScripts; [
-      thumbfast # pictures on the seek bar
-      mpris # media keys and najm's player
+      thumbfast
+      mpris
     ];
   };
 
