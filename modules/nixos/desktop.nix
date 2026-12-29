@@ -1,9 +1,16 @@
 { config, pkgs, inputs, ... }:
 
-let
-  strata = inputs.strata.packages.${pkgs.stdenv.hostPlatform.system}.default;
-in
 {
+  imports = [ inputs.strata.nixosModules.default ];
+
+  # also turns on gvfs (network shares) and udisks2 (disks)
+  programs.strata = {
+    enable = true;
+    fileChooserPortal.enable = true;
+    fileManagerService.enable = true;
+    defaultFileManager = true;
+  };
+
   programs.hyprland.enable = true;
 
   programs.niri.enable = false;
@@ -21,7 +28,6 @@ in
   };
   xdg.portal = {
     enable = true;
-    extraPortals = [ strata.fileChooserPortal ];
     config.hyprland = {
       default = [ "hyprland" "gtk" ];
       "org.freedesktop.impl.portal.FileChooser" = [ "strata" "gtk" ];
@@ -40,10 +46,4 @@ in
   };
 
   services.hardware.openrgb.enable = true;
-  services.dbus.packages = [ strata.fileManagerService ];
-  services.gvfs.enable = true;
-  services.udisks2.enable = true;
-  # Kiri 
-  # services.kiri.enable = true;
-  
 }

@@ -31,11 +31,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    kiri = {
-      url = "github:libracoder/kiri"; 
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    
     heronite = {
       url = "github:RafaelGoulartB/Heronite";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -68,13 +63,6 @@
           ./hosts/nixos
           { nixpkgs.overlays = [ inputs.obsidian-extensions.overlays.default ]; }
           sops-nix.nixosModules.sops
-          inputs.kiri.nixosModules.default
-           {
-             services.kiri = {
-               enable = true;
-               users = [ "anas" ];
-             };
-           }
           home-manager.nixosModules.home-manager
           {
             home-manager.useGlobalPkgs = true;

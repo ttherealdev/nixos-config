@@ -1,4 +1,0 @@
-
-{
-  services.kiri.enable = true;
-}

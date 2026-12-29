@@ -61,26 +61,6 @@
         "type": "github"
       }
     },
-    "kiri": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797959412,
-        "narHash": "sha256-CfPDPxGW6ygS8Ei1Zl2zd3EX6UbPwTPiPVqXCrAFfHY=",
-        "owner": "libracoder",
-        "repo": "kiri",
-        "rev": "9e9e37c0b04732d2d31ef549d34b1f7721a3657e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "libracoder",
-        "repo": "kiri",
-        "type": "github"
-      }
-    },
     "m3shapes": {
       "inputs": {
         "nixpkgs": [
@@ -158,7 +138,6 @@
       "inputs": {
         "heronite": "heronite",
         "home-manager": "home-manager",
-        "kiri": "kiri",
         "m3shapes": "m3shapes",
         "nixpkgs": "nixpkgs",
         "obsidian-extensions": "obsidian-extensions",
@@ -192,11 +171,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796622802,
-        "narHash": "sha256-HxgMwGiIn9i6K8vd/O6UPRMdnpGB3Yz3hgcGwIE1ixc=",
+        "lastModified": 1798529122,
+        "narHash": "sha256-JHVZDMLTv7UoVca33pAyYhB2kSwXgM4N9ruj+Mq8oHA=",
         "owner": "lgse",
         "repo": "strata",
-        "rev": "7809a3e95207aa275d216f9e9dff24eb2bc43bd6",
+        "rev": "bd2e8f3dfeedfc711dbd03b6c9c71f4bdc4405b9",
         "type": "github"
       },
       "original": {
