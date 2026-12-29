@@ -1,6 +1,8 @@
 { pkgs, inputs, ... }:
 
 {
+ # Kiri
+  
   programs.yazi.enable = true;
   programs.ydotool.enable = true;
   environment.systemPackages = with pkgs; [
@@ -47,8 +49,9 @@
     cava
 
     swayimg
-    
+    pkgs.codex
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.strata.packages.${pkgs.stdenv.hostPlatform.system}.default
+    whatsie
   ];
 }

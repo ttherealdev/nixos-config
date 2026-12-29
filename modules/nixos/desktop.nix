@@ -43,4 +43,7 @@ in
   services.dbus.packages = [ strata.fileManagerService ];
   services.gvfs.enable = true;
   services.udisks2.enable = true;
+  # Kiri 
+  # services.kiri.enable = true;
+  
 }
